@@ -53,9 +53,9 @@ afterEvaluate {
     publishing {
         publications {
             create<MavenPublication>("release") {
-                groupId = "com.loyltworks"
+                groupId = "com.github.loyltworks"
                 artifactId = "rootchecker"
-                version = "1.0.0"
+                version = "1.0.2"
 
                 from(components["release"])
 
